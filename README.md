@@ -37,7 +37,7 @@ npm run dev
 
 正式仓库：
 
-https://github.com/Turing-Mirror/Mirror-Test
+https://github.com/mirafuwa/Mirror-Test
 
 ## Cloudflare Pages
 
